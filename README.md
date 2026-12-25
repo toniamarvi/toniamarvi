@@ -1,4 +1,4 @@
-Hello! 
+Hello voyager! 
 
 My name is Toni, and I'm an Undergraduate Honors Computer Science student at Texas Tech University.
 
